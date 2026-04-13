@@ -1,0 +1,5 @@
+{
+  "name": "PneumoScan AI: 2-Stage Detection",
+  "description": "A professional 2-stage AI system for pneumonia detection. Stage 1 classifies chest X-rays, and Stage 2 detects pneumonia with confidence scores and technical documentation.",
+  "requestFramePermissions": []
+}
